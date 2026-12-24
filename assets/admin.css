@@ -1,0 +1,7 @@
+.connecsi-wrap h1 { margin-bottom: 12px; }
+.connecsi-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 20px 24px; max-width: 760px; }
+.connecsi-list { list-style: disc; padding-left: 20px; }
+.connecsi-list li { margin-bottom: 6px; }
+.connecsi-disconnect { margin-top: 24px; max-width: 760px; }
+.connecsi-disconnect summary { cursor: pointer; color: #b32d2e; }
+.connecsi-inline { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 12px 0; }
